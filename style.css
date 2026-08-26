@@ -15,7 +15,7 @@ body {
   font-family: 'Source Sans 3', 'Segoe UI', sans-serif;
 
   color: #000;           /* 全局文字颜色（深灰），改成 #000 就是纯黑 */
-  background: #fafaf8;   /* 页面背景色（微暖白），改成 #fff 就是纯白 */
+  background: #fff;      /* 页面背景色（纯白） */
   line-height: 1.5;      /* 行高（1.5 = 字号的 1.5 倍），越大行间距越宽 */
   font-size: 19px;       /* ★ 全局基础字号，改这一个值就能整体放大/缩小 */
 }
